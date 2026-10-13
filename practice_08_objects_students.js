@@ -82,14 +82,32 @@ console.log(movie)
 //   createStudent("Alex", 11, 3.7)  → { name: "Alex", grade: 11, gpa: 3.7, isHonors: true }
 //   createStudent("Sam",  10, 2.9)  → { name: "Sam",  grade: 10, gpa: 2.9, isHonors: false }
 
-function createStudent(name, grade, gpa) {
+function createStudent(name, grade, gpa,) {
   // TODO: return an object with name, grade, gpa, and isHonors
+if (gpa >= 3.5) {
+  honor = true
+}
+else if (gpa <= 3.5) {
+  honor = false
+}
+
+
+
+  const document = {
+  name : name,
+  grade : grade,
+  gpa : gpa,
+  isHonors : honor
+}
+return document
+
+
 }
 
 // Test your function — uncomment when ready:
-// console.log("\n--- Problem 2 ---");
-// console.log(createStudent("Alex", 11, 3.7));
-// console.log(createStudent("Sam", 10, 2.9));
+ console.log("\n--- Problem 2 ---");
+ console.log(createStudent("Alex", 11, 3.7));
+ console.log(createStudent("Sam", 10, 2.9));
 
 // =================================================================
 // PROBLEM 3 — Searching an Array of Objects
@@ -102,16 +120,41 @@ function createStudent(name, grade, gpa) {
 //   findByName(students, "ChenZee") → { name: "ChenZee", grade: 12, gpa: 3.5, isHonors: false }
 //   findByName(students, "Marcus")  → null
 
-function findByName(students, targetName) {
+function findByName(students, targetName, grade, gpa) {
   // TODO: use .find() to search by name
   // Hint: .find() returns undefined if nothing matches — convert that to null using || (or) operator
+  
+  if (gpa >= 3.5) {
+  honor = true
+}
+else if (gpa <= 3.5) {
+  honor = false
+}
+  
+
+  student.find(targetName)
+const targetname = student.find(targetname, grade, gpa,)
+
+
+
+
+return search;
+
+
+
 }
 
+
+
+
+
+
+
 // Test your function — uncomment when ready:
-// console.log("\n--- Problem 3 ---");
-// console.log(findByName(students, "ChenZee"));
-// console.log(findByName(students, "Jane"));
-// console.log(findByName(students, "Marcus"));
+ console.log("\n--- Problem 3 ---");
+ console.log(findByName(students, "ChenZee"));
+ console.log(findByName(students, "Jane"));
+ console.log(findByName(students, "Marcus"));
 
 // =================================================================
 // PROBLEM 4 — Roster Report
