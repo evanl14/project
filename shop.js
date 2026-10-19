@@ -1,9 +1,23 @@
-const items = [ 
-    clothing :'shirt', 'pants', 'jacket', 'shorts','socks''hoodie'
-    accessories : 'watch', 'glasses', 'shoes','slides','hat',
+const items = [ {
+    item: "shirt",
+    categorie: "clothing"
+    },
+    {item: "pants",
+    categorie: "clothing"
+    },
+    {item: "jacket",
+    categorie: "clothing"    
+    },
+    {item: "shorts"
     
-    'watch' 'glasses' 'shoes','slides''hat',
-    'chain', 'earings', 'ring', 'phone','bag','socks', 'hoodie','belt', 'laptop','bracelet', 'necklace' ]
+    }
+    
+    
+    
+    /* clothing :'shirt', 'pants', 'jacket', 'shorts','socks','hoodie', 'socks','shoes'
+    accessories : 'watch', 'glasses','slides','hat','chain','earings','ring','bag','belt','bracelet', 'necklace' 
+    devices: 'phone', 'laptop'
+    footwear : 'shoes' , 'slides'] */
 console.log(items[0])
 
 
