@@ -1,72 +1,92 @@
 const items = [ {
     item: "shirt",
-    category: "clothing"
+    category: "clothing",
+    price : "15"
     },
     {item: "pants",
-    category: "clothing"
+    category: "clothing",
+    price : "20"
     },
     {item: "jacket",
-    category: "clothing"    
+    category: "clothing" ,  
+    price : "45" 
     },
     {item: "shorts",
-    category: "clothing"
+    category: "clothing",
+    price : "15"
     },
     {item: "socks",
-    category: "clothing"
+    category: "clothing",
+    price : "10"
     },
     {item: "hoodie",
-    category: "clothing"
+    category: "clothing",
+    price : "30"
     },
     {item: "shoe",
-    category: "foot wear"
+    category: "foot wear",
+    price : "100"
     },
     {item: "slides",
-    category: "foot wear"
+    category: "foot wear",
+    price : "30"
     },
     {item: "watch",
-    category: "accessories"
+    category: "accessories",
+    price : "500"
     },
     {item: "glasses",
-    category: "accessories"
+    category: "accessories",
+    price : "100"
     },
     {item: "hat",
-    category: "accessories"
+    category: "accessories",
+    price : "50"
     },
     {item: "chain",
-    category: "accessories"
+    category: "accessories",
+    price : "300"
     },
     {item: "earings",
-    category: "accessories"
+    category: "accessories",
+    price : "250"
     },
     {item: "ring",
-    category: "accessories"
+    category: "accessories",
+    price : "50"
     },
     {item: "bag",
-    category: "accessories"
+    category: "accessories",
+    price : "70"
     },
     {item: "belt",
-    category: "accessories"
+    category: "accessories",
+    price : "40"
     },
     {item: "bracelet",
-    category: "accessories"
+    category: "accessories",
+    price : "25"
     },
     {item: "necklace",
-    category: "accessories"
+    category: "accessories",
+    price : "75"
     },
     {item: "phone",
-    category: "devices"
+    category: "devices",
+    price : "800"
     },
     {item: "laptop",
-    category: "devices"
+    category: "devices",
+    price : "1000"
     },
 ]
 const cart = []
-function addtocart(item){
-cart.push(item.item)
+function addtocart(items){
+cart.push(items.items)
 }
 
-function removefromcart(item){
-cart.pop (item.item)
+function removefromcart(items){
+cart.pop (items.items)
 }
 
 
@@ -74,8 +94,31 @@ cart.pop (item.item)
 addtocart(items[2])
 console.log(cart)
 
+
+
 removefromcart(items[2])
 console.log(cart)
+
+function totalcost( items){
+let cost = 0
+for (let i = 0; i < cart.length; i++ ) {
+
+
+
+
+
+
+}
+
+return totalcost
+
+
+
+}
+
+console.log(items[2,3].price)
+
+
 
 
 
