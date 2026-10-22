@@ -85,39 +85,39 @@ function addtocart(items){
 cart.push(items.items)
 }
 
-function removefromcart(items){
+/* function removefromcart(items){
 cart.pop (items.items)
-}
+} */
 
 
 
 addtocart(items[2])
 console.log(cart)
 
-
+/* 
 
 removefromcart(items[2])
 console.log(cart)
+ */
 
-function totalcost( items){
 let cost = 0
+function totalcost(){
+
+
 for (let i = 0; i < cart.length; i++ ) {
-
+    cost = cost + cart[i].price
+}
 
 
 
 
 
 }
+totalcost()
 
-return totalcost
-
-
-
-}
-
-console.log(items[2,3].price)
-
+console.log(cart)
+console.log(cost)
+console.log(items[2,3])
 
 
 
