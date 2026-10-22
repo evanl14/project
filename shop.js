@@ -1,83 +1,83 @@
 const items = [ {
     item: "shirt",
     category: "clothing",
-    price : "15"
+    price: "15"
     },
     {item: "pants",
     category: "clothing",
-    price : "20"
+    price: "20"
     },
     {item: "jacket",
     category: "clothing" ,  
-    price : "45" 
+    price: "45" 
     },
     {item: "shorts",
     category: "clothing",
-    price : "15"
+    price: "15"
     },
     {item: "socks",
     category: "clothing",
-    price : "10"
+    price: "10"
     },
     {item: "hoodie",
     category: "clothing",
-    price : "30"
+    price: "30"
     },
     {item: "shoe",
     category: "foot wear",
-    price : "100"
+    price: "100"
     },
     {item: "slides",
     category: "foot wear",
-    price : "30"
+    price: "30"
     },
     {item: "watch",
     category: "accessories",
-    price : "500"
+    price: "500"
     },
     {item: "glasses",
     category: "accessories",
-    price : "100"
+    price: "100"
     },
     {item: "hat",
     category: "accessories",
-    price : "50"
+    price: "50"
     },
     {item: "chain",
     category: "accessories",
-    price : "300"
+    price: "300"
     },
     {item: "earings",
     category: "accessories",
-    price : "250"
+    price: "250"
     },
     {item: "ring",
     category: "accessories",
-    price : "50"
+    price: "50"
     },
     {item: "bag",
     category: "accessories",
-    price : "70"
+    price: "70"
     },
     {item: "belt",
     category: "accessories",
-    price : "40"
+    price: "40"
     },
     {item: "bracelet",
     category: "accessories",
-    price : "25"
+    price: "25"
     },
     {item: "necklace",
     category: "accessories",
-    price : "75"
+    price: "75"
     },
     {item: "phone",
     category: "devices",
-    price : "800"
+    price: "800"
     },
     {item: "laptop",
     category: "devices",
-    price : "1000"
+    price: "1000"
     },
 ]
 const cart = []
