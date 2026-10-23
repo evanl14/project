@@ -83,13 +83,14 @@ const items = [ {
 const cart = []
 function addtocart(items){
 cart.push(items.items)
-}
+
 
 /* function removefromcart(items){
 cart.pop (items.items)
 } */
 
-
+return addtocart;
+}
 
 addtocart(items[2])
 console.log(cart)
@@ -108,12 +109,12 @@ for (let i = 0; i < cart.length; i++ ) {
     cost = cost + cart[i].price
 }
 
-
+return totalcost;
 
 
 
 }
-totalcost()
+
 
 console.log(cart)
 console.log(cost)
