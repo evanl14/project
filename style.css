@@ -12,10 +12,13 @@ padding: 0;
 
 }
 
+nav{
 
+}
 
 header {
-    background-color :#605dff;
+    background-image : url("Absolute_Cinema.webp");
+    height: 25%;
     padding: 50px;
     text-align : center;
     font-size: 35px;
