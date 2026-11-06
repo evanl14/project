@@ -12,6 +12,15 @@ padding: 0;
 
 }
 
+
+
+header {
+    background-color :#605dff;
+    padding: 50px;
+    text-align : center;
+    font-size: 35px;
+    color : black;
+}
 body{
     background-color : #ffffff; 
 
