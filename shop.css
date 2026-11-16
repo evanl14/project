@@ -10,6 +10,7 @@
   flex-direction: row;
   flex-wrap: wrap;
   justify-content: space-around;
+  
 }
 
 header {
@@ -20,7 +21,7 @@ header {
     color : black;
 }
 body{
-    background-color : #191e24; 
+    background-color : #000000; 
 
 }
 
