@@ -1,19 +1,24 @@
-const items = [ {
+
+
+    const animalListings = [ {
     item: "shirt",
     category: "clothing",
-    price: "15"
+    price: "$15",
+    img: "Shirt.jpg"
     },
     {item: "pants",
     category: "clothing",
-    price: "20"
+    price: "$20",
+    img: "Pants.jpg"
     },
     {item: "jacket",
     category: "clothing" ,  
-    price: "45" 
+    price: "$45" ,
+    img: " Jacket.jpg"
     },
     {item: "shorts",
     category: "clothing",
-    price: "15"
+    price: "15",
     },
     {item: "socks",
     category: "clothing",
@@ -80,6 +85,35 @@ const items = [ {
     price: "1000"
     },
 ]
+
+
+
+function inject(item) {
+  const container = document.querySelector(".container");
+  container.insertAdjacentHTML(
+    "beforeend",
+    `<div class="card">
+        <h2 class="card-header">${item.item}</h2>
+        <img class ="img"src="${item.img}" alt="" />
+        <p>${item.price}</p>
+        <button class="btn">Add to Cart</button>
+      </div> `,
+  );
+}
+
+animalListings.forEach(inject);
+
+//make 1 html card, comment it out
+//select the container
+//forEach on items to inject to screen
+//select add cart buttons
+const buttons = document.querySelectorAll("button");
+buttons.forEach((button) => 
+    button.addEventListener("click", function (event) {
+    console.log(event.target.closest(".card").getAttribute("data-item"));
+    
+    }),
+);
 const cart = []
 function addtocart(items){
 cart.push(items.items)
