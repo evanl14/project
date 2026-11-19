@@ -35,6 +35,9 @@ body{
   border-radius: 8px;
 }
 
+.cart{
+  flex-wrap: wrap-reverse;
+}
 
 
 

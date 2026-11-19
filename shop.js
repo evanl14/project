@@ -1,88 +1,108 @@
 
 
     const animalListings = [ {
-    item: "shirt",
+    item: "Shirt",
     category: "clothing",
     price: "$15",
     img: "Shirt.jpg"
     },
-    {item: "pants",
+    {item: "Pants",
     category: "clothing",
     price: "$20",
     img: "Pants.jpg"
     },
-    {item: "jacket",
+    {item: "Jacket",
     category: "clothing" ,  
     price: "$45" ,
     img: " Jacket.jpg"
     },
-    {item: "shorts",
+    {item: "Vest",
     category: "clothing",
-    price: "15",
+    price: "$60",
+    img: "vest.jpg"
     },
-    {item: "socks",
+    {item: "Shorts",
     category: "clothing",
-    price: "10"
+    price: "$15",
+    img: "Shorts.webp"
     },
-    {item: "hoodie",
+    {item: "Socks",
     category: "clothing",
-    price: "30"
+    price: "$10",
+    img: "Socks.jpg"
     },
-    {item: "shoe",
+    {item: "Hoodie",
+    category: "clothing",
+    price: "$30",
+    img: "Hoodie.webp"
+    },
+    {item: "Shoe",
     category: "foot wear",
-    price: "100"
+    price: "$100",
+    img: "Shoes.jpg"
+
     },
-    {item: "slides",
+    {item: "Slides",
     category: "foot wear",
-    price: "30"
+    price: "$30",
+    img: "Slides.jpg"
     },
-    {item: "watch",
+    {item: "Watch",
     category: "accessories",
-    price: "500"
+    price: "$15000",
+    img: "Watch.jpg"
     },
-    {item: "glasses",
+    {item: "Glasses",
     category: "accessories",
-    price: "100"
+    price: "$100",
+    img: "glasses.jpg"
+
     },
-    {item: "hat",
+    {item: "Hat",
     category: "accessories",
-    price: "50"
+    price: "$50",
+    img: "hat.jpg"
+
     },
-    {item: "chain",
+    {item: "Chain",
     category: "accessories",
-    price: "300"
+    price: "$300",
+    img: "chain.jpg"
     },
-    {item: "earings",
+    {item: "Earings",
     category: "accessories",
-    price: "250"
+    price: "$250",
+    img: "earings.jpg"
     },
-    {item: "ring",
+    {item: "Ring",
     category: "accessories",
-    price: "50"
+    price: "$50",
+    img: "ring.jpg"
     },
-    {item: "bag",
+    {item: "Bag",
     category: "accessories",
-    price: "70"
+    price: "$70",
+    img: "bag.jpg "
     },
-    {item: "belt",
+    {item: "Belt",
     category: "accessories",
-    price: "40"
+    price: "$40",
+    img: "belt.jpg"
     },
-    {item: "bracelet",
+    {item: "Bracelet",
     category: "accessories",
-    price: "25"
+    price: "$25",
+    img: "bracelet.jpg"
     },
-    {item: "necklace",
-    category: "accessories",
-    price: "75"
-    },
-    {item: "phone",
+    {item: "Phone",
     category: "devices",
-    price: "800"
+    price: "$800",
+    img: "phone.jpg"
     },
-    {item: "laptop",
+    {item: "Laptop",
     category: "devices",
-    price: "1000"
+    price: "$1000",
+    img: "laptop.jpg"
     },
 ]
 
@@ -97,6 +117,7 @@ function inject(item) {
         <img class ="img"src="${item.img}" alt="" />
         <p>${item.price}</p>
         <button class="btn">Add to Cart</button>
+        <button class="cart">Cart</button>
       </div> `,
   );
 }
