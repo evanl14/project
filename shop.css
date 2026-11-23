@@ -20,7 +20,7 @@ header {
     background-color :#605dff;
     padding: 130px;
     text-align : center;
-    font-size: 50px;
+    font-size: 70px;
     color : black;
 }
 body{
@@ -35,10 +35,19 @@ body{
   border-radius: 8px;
 }
 
-.cart{
-  flex-wrap: wrap-reverse;
-}
+.cart {
+    position: absolute;
+    top: 16px;                
+    right: 20px;              
+    font-size: 16px;           
+    padding: 8px 14px;
 
+}
+.cart img {
+    display: block;
+    width: 20px;              
+    height:20px;
+}
 
 
 

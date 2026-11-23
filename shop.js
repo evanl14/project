@@ -117,17 +117,14 @@ function inject(item) {
         <img class ="img"src="${item.img}" alt="" />
         <p>${item.price}</p>
         <button class="btn">Add to Cart</button>
-        <button class="cart">Cart</button>
+  
       </div> `,
   );
 }
 
 animalListings.forEach(inject);
 
-//make 1 html card, comment it out
-//select the container
-//forEach on items to inject to screen
-//select add cart buttons
+
 const buttons = document.querySelectorAll("button");
 buttons.forEach((button) => 
     button.addEventListener("click", function (event) {
@@ -140,21 +137,13 @@ function addtocart(items){
 cart.push(items.items)
 
 
-/* function removefromcart(items){
-cart.pop (items.items)
-} */
-
 return addtocart;
 }
 
 addtocart(items[2])
 console.log(cart)
 
-/* 
 
-removefromcart(items[2])
-console.log(cart)
- */
 
 let cost = 0
 function totalcost(){
