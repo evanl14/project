@@ -133,6 +133,8 @@ buttons.forEach((button) =>
     }),
 );
 const cart = []
+
+
 function addtocart(items){
 cart.push(items.items)
 
