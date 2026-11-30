@@ -147,6 +147,7 @@ console.log(cart)
 
 
 
+
 let cost = 0
 function totalcost(){
 
