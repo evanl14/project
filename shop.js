@@ -1,6 +1,6 @@
 
 
-    const animalListings = [ {
+    const products = [ {
     item: "Shirt",
     category: "clothing",
     price: "$15",
@@ -122,7 +122,7 @@ function inject(item) {
   );
 }
 
-animalListings.forEach(inject);
+products.forEach(inject);
 
 
 const buttons = document.querySelectorAll("button");
@@ -136,14 +136,19 @@ const cart = []
 
 
 function addtocart(items){
-cart.push(items.items)
+for (let i = 0; i < products.length; i++)
+
+
+    cart.push(items.items)
+
+
+
 
 
 return addtocart;
 }
 
-addtocart(items[2])
-console.log(cart)
+
 
 
 
