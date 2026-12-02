@@ -112,42 +112,47 @@ function inject(item) {
   const container = document.querySelector(".container");
   container.insertAdjacentHTML(
     "beforeend",
-    `<div class="card">
+    `<div class="card" data-item = "${item.item}">
         <h2 class="card-header">${item.item}</h2>
         <img class ="img"src="${item.img}" alt="" />
         <p>${item.price}</p>
         <button class="btn">Add to Cart</button>
-  
+     <button class="cart">
+  <img src="Cart.png" alt="" /> Cart (<span class="cart-count">0</span>)
+</button>
       </div> `,
   );
 }
 
-products.forEach(inject);
 
+const cart = [];
 
-const buttons = document.querySelectorAll("button");
-buttons.forEach((button) => 
-    button.addEventListener("click", function (event) {
-    console.log(event.target.closest(".card").getAttribute("data-item"));
-    
-    }),
-);
-const cart = []
-
-
-function addtocart(items){
-for (let i = 0; i < products.length; i++)
-
-
-    cart.push(items.items)
-
-
-
-
-
-return addtocart;
+function addtocart(items) {
+  for (let i = 0; i < products.length; i++) {
+    if (products[i].item === items) {
+      cart.push(products[i]);
+      break;
+    }
+  }
 }
 
+function updateCartCount() {
+  const counts = document.querySelectorAll(".cart-count");
+  for (let i = 0; i < counts.length; i++) {
+    counts[i].textContent = cart.length;
+  }
+}
+
+products.forEach(inject);
+
+const buttons = document.querySelectorAll(".btn");
+buttons.forEach((button) => {
+  button.addEventListener("click", function (event) {
+    const itemName = event.target.closest(".card").getAttribute("data-item");
+    addtocart(itemName);
+    updateCartCount();
+  });
+});
 
 
 
