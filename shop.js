@@ -120,6 +120,7 @@ function inject(item) {
      <button class="cart">
   <img src="Cart.png" alt="" /> Cart (<span class="cart-count">0</span>)
 </button>
+<button>Remove</button> data-item = "${item.item}"
       </div> `,
   );
 }
@@ -136,7 +137,7 @@ function addtocart(items) {
   }
 }
 
-function updateCartCount() {
+function addcartcount() {
   const counts = document.querySelectorAll(".cart-count");
   for (let i = 0; i < counts.length; i++) {
     counts[i].textContent = cart.length;
@@ -150,17 +151,30 @@ buttons.forEach((button) => {
   button.addEventListener("click", function (event) {
     const itemName = event.target.closest(".card").getAttribute("data-item");
     addtocart(itemName);
-    updateCartCount();
+    addcartcount();
   });
 });
 
+function removefromcart(items){
+  if (products[i].item === items){
+  for (let i = 0; i < products.length; i--){
+    cart.pop(products[i])
+    break;
+  }
+}
+}
+
+function removefromcartcount(){
+  const counts = document.querySelector(".cart-count");
+  for (let i = 0; i < counts.length; i--) {
+    counts[i].textContent = cart.length;
+}
+
+}
 
 
-
-
-let cost = 0
 function totalcost(){
-
+let cost = 0
 
 for (let i = 0; i < cart.length; i++ ) {
     cost = cost + cart[i].price
