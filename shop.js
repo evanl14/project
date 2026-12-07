@@ -120,7 +120,7 @@ function inject(item) {
      <button class="cart">
   <img src="Cart.png" alt="" /> Cart (<span class="cart-count">0</span>)
 </button>
-<button>Remove</button> data-item = "${item.item}"
+<button class = "removebtn" data-item = "${item.item}" >Remove</button> 
       </div> `,
   );
 }
@@ -137,7 +137,7 @@ function addtocart(items) {
   }
 }
 
-function addcartcount() {
+function updatecartcount() {
   const counts = document.querySelectorAll(".cart-count");
   for (let i = 0; i < counts.length; i++) {
     counts[i].textContent = cart.length;
@@ -151,26 +151,31 @@ buttons.forEach((button) => {
   button.addEventListener("click", function (event) {
     const itemName = event.target.closest(".card").getAttribute("data-item");
     addtocart(itemName);
-    addcartcount();
+    updatecartcount();
   });
 });
 
-function removefromcart(items){
-  if (products[i].item === items){
-  for (let i = 0; i < products.length; i--){
-    cart.pop(products[i])
-    break;
+const removeButtons = document.querySelectorAll(".removebtn");
+removeButtons.forEach((button) => {
+  button.addEventListener("click", function (event) {
+    const itemName = event.target.getAttribute("data-item");
+    removefromcart(itemName);
+    updatecartcount();
+  });
+});
+
+
+
+function removefromcart(itemName) {
+  for (let i = 0; i < cart.length; i++) {
+    if (cart[i].item === itemName) {
+      cart.splice(i, 1);
+      break;
+    }
   }
 }
-}
 
-function removefromcartcount(){
-  const counts = document.querySelector(".cart-count");
-  for (let i = 0; i < counts.length; i--) {
-    counts[i].textContent = cart.length;
-}
 
-}
 
 
 function totalcost(){
